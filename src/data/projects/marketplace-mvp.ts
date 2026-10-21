@@ -14,45 +14,76 @@ import concept05 from '../../assets/images/projects/marketplace-mvp/concept-05.w
 import concept06 from '../../assets/images/projects/marketplace-mvp/concept-06.webp';
 import concept07 from '../../assets/images/projects/marketplace-mvp/concept-07.webp';
 import concept08 from '../../assets/images/projects/marketplace-mvp/concept-08.webp';
-import type { Project } from './types';
+import { sectionTitles } from '../../i18n/ui';
+import type { ProjectData } from './types';
 
-export const marketplaceMvp: Project = {
+export const marketplaceMvp: ProjectData = {
   slug: 'marketplace-mvp',
-  title: 'MVP Маркетплейса',
+  title: { ru: 'MVP Маркетплейса', en: 'Marketplace MVP' },
   description: [
-    'Я спроектировала приложение с нуля в рамках учебного проекта. По итогу разработаны более 60+ экранов продукта в светлой и тёмной темах (всего 120+ экранов).',
-    'Работа велась по полному циклу дизайн-процесса, близкому к реальной продуктовой разработке: от аналитики и постановки задач до финального UI.',
+    {
+      ru: 'Я спроектировала приложение с нуля в рамках учебного проекта. По итогу разработаны более 60+ экранов продукта в светлой и тёмной темах (всего 120+ экранов).',
+      en: 'I designed this app from scratch as a student project. I created 60+ product screens in light and dark themes (120+ screens in total).',
+    },
+    {
+      ru: 'Работа велась по полному циклу дизайн-процесса, близкому к реальной продуктовой разработке: от аналитики и постановки задач до финального UI.',
+      en: 'Throughout the project, I followed a full-cycle design process closely modeled after real-world product development, encompassing everything from initial analytics and task definition to the final UI.',
+    },
   ],
   tags: ['Mobile App', 'B2C', 'UX/UI design'],
   thumbnail,
 
-  pageTitle: 'Маркетплейс MVP',
+  pageTitle: { ru: 'Маркетплейс MVP', en: 'Marketplace MVP' },
   meta: {
     tags: 'mobile app, ux/ui design, B2C',
-    about: 'MVP мобильного приложения для маркетплейса одежды (учебный проект)',
+    about: {
+      ru: 'MVP мобильного приложения для маркетплейса одежды (учебный проект)',
+      en: 'MVP of a mobile application for a clothing marketplace (student project)',
+    },
   },
   sections: [
     {
-      title: 'Моя роль',
+      title: sectionTitles.role,
       blocks: [
         {
           list: [
-            'Спроектировала интерфейс маркетплейса одежды «с нуля» до финальных макетов.',
-            'Обосновывала решения данными исследований и бенчмаркингом конкурентов.',
-            'Подготовила интерактивные прототипы и детализированный дизайн для iOS.',
-            'Собрала масштабируемый UI-кит, упрощающий дальнейшую разработку.',
-            'Улучшала продукт на основе тестов и фидбека реальных пользователей.',
-            'Инструменты: Figma, Midjourney, Photoshop, ChatGPT',
+            {
+              ru: 'Спроектировала интерфейс маркетплейса одежды «с нуля» до финальных макетов.',
+              en: 'Designed a clothing marketplace app from scratch to final mockups.',
+            },
+            {
+              ru: 'Обосновывала решения данными исследований и бенчмаркингом конкурентов.',
+              en: 'Based design decisions on research data and competitive benchmarking.',
+            },
+            {
+              ru: 'Подготовила интерактивные прототипы и детализированный дизайн для iOS.',
+              en: 'Created interactive prototypes and detailed UI designs for iOS.',
+            },
+            {
+              ru: 'Собрала масштабируемый UI-кит, упрощающий дальнейшую разработку.',
+              en: 'Built a scalable UI kit to make future development easier.',
+            },
+            {
+              ru: 'Улучшала продукт на основе тестов и фидбека реальных пользователей.',
+              en: 'Improved the product based on usability testing and feedback from real users.',
+            },
+            {
+              ru: 'Инструменты: Figma, Midjourney, Photoshop, ChatGPT',
+              en: 'Tools: Figma, Midjourney, Photoshop, ChatGPT',
+            },
           ],
         },
       ],
     },
     {
-      title: 'Результаты работы',
+      title: sectionTitles.results,
       blocks: [
         {
           paragraphs: [
-            'В результате работы было создано 120+ экранов: 60+ уникальных экранов в темной и светлой темах, а также разработана основная часть дизайн-системы.',
+            {
+              ru: 'В результате работы было создано 120+ экранов: 60+ уникальных экранов в темной и светлой темах, а также разработана основная часть дизайн-системы.',
+              en: 'Created 120+ screens: 60+ unique screens in dark and light themes. Also built most of the design system.',
+            },
           ],
         },
       ],
@@ -67,19 +98,19 @@ export const marketplaceMvp: Project = {
         desktop: { width: 866, height: 479 },
       },
       {
-        caption: 'Дизайн-система | Variables',
+        caption: { ru: 'Дизайн-система | Variables', en: 'Design System | Variables' },
         layout: 'single',
         images: [{ src: variables, width: 370, height: 246 }],
         desktop: { width: 757, height: 402 },
       },
       {
-        caption: 'Дизайн-система | Компоненты',
+        caption: { ru: 'Дизайн-система | Компоненты', en: 'Design System | Components' },
         layout: 'single',
         images: [{ src: components, width: 370, height: 175 }],
         desktop: { width: 757, height: 357 },
       },
       {
-        caption: 'Вайрфреймы',
+        caption: { ru: 'Вайрфреймы', en: 'Wireframes' },
         layout: 'grid',
         images: [wireframe01, wireframe02, wireframe03, wireframe04].map((src) => ({
           src,
@@ -90,7 +121,7 @@ export const marketplaceMvp: Project = {
         desktop: { width: 176.5, height: 382, gap: 20 },
       },
       {
-        caption: 'Визуальная концепция',
+        caption: { ru: 'Визуальная концепция', en: 'Visual concept' },
         layout: 'grid',
         images: [
           concept01,
@@ -107,7 +138,7 @@ export const marketplaceMvp: Project = {
     ],
   ],
   link: {
-    label: 'Ссылка на проект в Figma',
+    label: { ru: 'Ссылка на проект в Figma', en: 'Figma link' },
     href: 'https://www.figma.com/design/sniHkreM9UmfTMdzRneWhA/Irina-Kniazeva-%7C-Mobile-App?node-id=2803-18183&t=FefLi5a3VfazrQBH-1',
   },
 };

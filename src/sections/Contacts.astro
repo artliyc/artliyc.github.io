@@ -1,10 +1,15 @@
 ---
 import ContactCard from '../components/ContactCard.astro';
-import { contacts } from '../data/contacts';
+import { contacts as data } from '../data/contacts';
+import { getLocale, resolve } from '../i18n';
+
+const locale = getLocale(Astro);
+const contacts = resolve(data, locale);
+const title = resolve({ ru: 'Всегда на связи', en: 'Always in touch' }, locale);
 ---
 
 <section class="contacts container screen" id="contacts">
-  <h2 class="h1 trim">Всегда на связи</h2>
+  <h2 class="h1 trim">{title}</h2>
   <ul class="list">
     {
       contacts.map((contact) => (

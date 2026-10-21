@@ -41,22 +41,36 @@ export const generativeModels = ['Flux', 'Midjourney', 'Nano Banana', 'Seedream'
 export const workflowTools = ['Claude Design', 'Figma MCP', 'Figma agents', 'Claude Code'];
 
 export const uxuiSkills = [
-  'UX-исследования',
-  'Пользовательские сценарии',
-  'Вайрфреймы',
-  'Прототипирование',
-  'Мокапы',
-  'Игровой интерфейс (меню, HUD, поп-апы)',
-  'Разработка дизайн-систем',
-  'Визуальная иерархия',
+  { ru: 'UX-исследования', en: 'UX Research' },
+  { ru: 'Пользовательские сценарии', en: 'User Flows' },
+  { ru: 'Вайрфреймы', en: 'Wireframing' },
+  { ru: 'Прототипирование', en: 'Prototyping' },
+  { ru: 'Мокапы', en: 'UI Mockups' },
+  { ru: 'Игровой интерфейс (меню, HUD, поп-апы)', en: 'Game UI Design: Menus, HUD, and Pop-ups' },
+  { ru: 'Разработка дизайн-систем', en: 'Design Systems Development' },
+  { ru: 'Визуальная иерархия', en: 'Visual Hierarchy' },
 ];
 
 export const softSkills = [
-  'Фокус на бизнес-целях: дизайн-решения направлены на достижение конкретных задач.',
-  'Работа в ограничениях: сохраняю качество при жестких сроках и технических рамках.',
-  'Открытость к фидбеку: использую критику как инструмент улучшения продукта.',
-  'Непрерывное развитие: регулярно развиваю навыки и углубляю экспертизу.',
+  {
+    ru: 'Фокус на бизнес-целях: дизайн-решения направлены на достижение конкретных задач.',
+    en: 'Business-Goal Oriented: I focus on aligning design decisions with business objectives.',
+  },
+  {
+    ru: 'Работа в ограничениях: сохраняю качество при жестких сроках и технических рамках.',
+    en: 'Adept at Working Within Constraints: I can deliver high-quality results even under tight technical or time limitations.',
+  },
+  {
+    ru: 'Открытость к фидбеку: использую критику как инструмент улучшения продукта.',
+    en: 'Receptive to Feedback: I value constructive criticism as a tool for product improvement.',
+  },
+  {
+    ru: 'Непрерывное развитие: регулярно развиваю навыки и углубляю экспертизу.',
+    en: 'Committed to Continuous Growth: I am dedicated to ongoing self-education and professional development.',
+  },
 ];
 
-export const softSkillsNote =
-  'Кроме того, я обладаю более чем семилетним опытом в профессиональной фотографии, благодаря которому умею работать с композицией, цветами, визуальными приемами.';
+export const softSkillsNote = {
+  ru: 'Кроме того, я обладаю более чем семилетним опытом в профессиональной фотографии, благодаря которому умею работать с композицией, цветами, визуальными приемами.',
+  en: 'I also have over seven years of experience in professional photography, so I have a strong eye for composition, color, and visual techniques.',
+};

@@ -1,10 +1,15 @@
 ---
 import ProjectCard from '../components/ProjectCard.astro';
-import { projects } from '../data/projects';
+import { getProjects } from '../data/projects';
+import { getLocale, resolve } from '../i18n';
+
+const locale = getLocale(Astro);
+const projects = getProjects(locale);
+const title = resolve({ ru: 'Мои проекты', en: 'My Projects' }, locale);
 ---
 
 <section class="projects container screen" id="projects">
-  <h2 class="h1 trim">Мои проекты</h2>
+  <h2 class="h1 trim">{title}</h2>
   <ul class="list">
     {
       projects.map((project) => (

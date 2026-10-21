@@ -3,27 +3,31 @@ import LanguageSwitch from './LanguageSwitch.astro';
 import NavItem from './NavItem.astro';
 import { navItems } from '../data/nav';
 import closeIcon from '../assets/icons/close.svg';
-import { url } from '../utils/url';
+import { getLocale, localeUrl, resolve } from '../i18n';
+import { ui } from '../i18n/ui';
 
 interface Props {
   active?: string;
 }
 
 const { active } = Astro.props;
+const locale = getLocale(Astro);
+const t = resolve(ui, locale);
+const items = resolve(navItems, locale);
 ---
 
-<dialog class="menu" id="menu" aria-label="Меню">
+<dialog class="menu" id="menu" aria-label={t.menu}>
   <div class="container top">
-    <button class="close" type="button" data-menu-close aria-label="Закрыть меню">
+    <button class="close" type="button" data-menu-close aria-label={t.closeMenu}>
       <img src={closeIcon.src} alt="" width="15" height="15" />
     </button>
     <nav>
       <ul class="list">
         {
-          navItems.map((item) => (
+          items.map((item) => (
             <li>
               <NavItem
-                href={url(`/#${item.id}`)}
+                href={localeUrl(locale, `/#${item.id}`)}
                 data-nav={item.id}
                 aria-current={item.id === active ? 'true' : undefined}
               >

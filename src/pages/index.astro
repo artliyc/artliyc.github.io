@@ -1,35 +1,5 @@
 ---
-import Base from '../layouts/Base.astro';
-import Contacts from '../sections/Contacts.astro';
-import Intro from '../sections/Intro.astro';
-import Projects from '../sections/Projects.astro';
-import Skills from '../sections/Skills.astro';
-import Testimonials from '../sections/Testimonials.astro';
+import HomePage from '../views/HomePage.astro';
 ---
 
-<Base title="Ирина — UX/UI дизайнер" description="Портфолио UX/UI дизайнера: игры, мобильные приложения и SaaS.">
-  <div class="page">
-    <Intro />
-    <Skills />
-    <Projects />
-    <Testimonials />
-    <Contacts />
-  </div>
-</Base>
-
-<style>
-  .page {
-    display: flex;
-    flex-direction: column;
-    gap: 100px;
-    padding-block: 36px;
-  }
-
-  /* The first desktop screen runs edge to edge under the floating header. */
-  @media (min-width: 1024px) {
-    .page {
-      gap: 0;
-      padding-block: 0;
-    }
-  }
-</style>
+<HomePage />

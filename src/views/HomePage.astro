@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import { getLocale, resolve } from '../i18n';
+import { ui } from '../i18n/ui';
+import Contacts from '../sections/Contacts.astro';
+import Intro from '../sections/Intro.astro';
+import Projects from '../sections/Projects.astro';
+import Skills from '../sections/Skills.astro';
+import Testimonials from '../sections/Testimonials.astro';
+
+const t = resolve(ui, getLocale(Astro));
+---
+
+<Base title={t.homeTitle} description={t.homeDescription}>
+  <div class="page">
+    <Intro />
+    <Skills />
+    <Projects />
+    <Testimonials />
+    <Contacts />
+  </div>
+</Base>
+
+<style>
+  .page {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    padding-block: 36px;
+  }
+
+  /* The first desktop screen runs edge to edge under the floating header. */
+  @media (min-width: 1024px) {
+    .page {
+      gap: 0;
+      padding-block: 0;
+    }
+  }
+</style>

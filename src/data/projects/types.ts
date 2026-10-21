@@ -1,10 +1,14 @@
 import type { ImageMetadata } from 'astro';
+import type { L, Resolved } from '../../i18n';
+
+/** Text that differs between languages, or a plain string that stays the same (names, tags). */
+type Text = string | L;
 
 /** A paragraph block or a bulleted list inside a text section. */
-export type TextBlock = { paragraphs: string[] } | { list: string[] };
+export type TextBlock = { paragraphs: L[] } | { list: L[] };
 
 export interface TextSection {
-  title: string;
+  title: L;
   blocks: TextBlock[];
 }
 
@@ -16,8 +20,8 @@ export interface GalleryImage {
   fit?: 'cover' | 'contain';
 }
 
-export interface GalleryItem {
-  caption?: string;
+export interface GalleryItemData {
+  caption?: Text;
   /**
    * list — captioned column of screens; single — one captioned image;
    * grid — two columns of phone screens.
@@ -32,17 +36,17 @@ export interface GalleryItem {
 }
 
 export interface ProjectLink {
-  label: string;
+  label: L;
   href: string;
   qr?: ImageMetadata;
 }
 
-export interface Project {
+export interface ProjectData {
   slug: string;
 
   /** Card on the main page. */
-  title: string;
-  description: string[];
+  title: Text;
+  description: L[];
   tags: string[];
   thumbnail: ImageMetadata;
   /**
@@ -52,11 +56,15 @@ export interface Project {
   crop?: { top: number; left: number; width: number; height: number };
 
   /** Project page. */
-  pageTitle?: string;
-  company?: string;
-  meta: { tags: string; about: string };
+  pageTitle?: Text;
+  company?: Text;
+  meta: { tags: string; about: L };
   sections: TextSection[];
   /** Groups are separated by 30px, items inside a group by 16px. */
-  gallery: GalleryItem[][];
+  gallery: GalleryItemData[][];
   link?: ProjectLink;
 }
+
+/** A project with the texts of one language, as the components receive it. */
+export type Project = Resolved<ProjectData>;
+export type GalleryItem = Resolved<GalleryItemData>;

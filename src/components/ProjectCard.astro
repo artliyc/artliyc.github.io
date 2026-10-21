@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import type { Project } from '../data/projects';
-import { url } from '../utils/url';
+import { getLocale, localeUrl } from '../i18n';
 
 interface Props {
   project: Project;
@@ -9,6 +9,7 @@ interface Props {
 
 const { project } = Astro.props;
 const { crop } = project;
+const locale = getLocale(Astro);
 const cropStyle = crop
   ? `top: ${crop.top}%; left: ${crop.left}%; width: ${crop.width}%; height: ${crop.height}%`
   : undefined;
@@ -16,7 +17,7 @@ const cropStyle = crop
 const displayWidth = Math.round((330 * (crop?.width ?? 100)) / 100);
 ---
 
-<a class="project-card" href={url(`/projects/${project.slug}/`)}>
+<a class="project-card" href={localeUrl(locale, `/projects/${project.slug}/`)}>
   <div class:list={['thumbnail', { cropped: crop }]}>
     <Image
       src={project.thumbnail}

@@ -1,14 +1,12 @@
-import { url } from '../utils/url';
-
 export const navItems = [
-  { id: 'about', label: 'Обо мне' },
-  { id: 'skills', label: 'Навыки' },
-  { id: 'projects', label: 'Проекты' },
-  { id: 'testimonials', label: 'Отзывы' },
-  { id: 'contacts', label: 'Контакты' },
+  { id: 'about', label: { ru: 'Обо мне', en: 'About' } },
+  { id: 'skills', label: { ru: 'Навыки', en: 'Skills' } },
+  { id: 'projects', label: { ru: 'Проекты', en: 'Projects' } },
+  { id: 'testimonials', label: { ru: 'Отзывы', en: 'Feedback' } },
+  { id: 'contacts', label: { ru: 'Контакты', en: 'Contacts' } },
 ] as const;
 
 export const languages = [
-  { locale: 'ru', label: 'RUS', href: url('/') },
-  { locale: 'en', label: 'ENG', href: url('/en/') },
+  { locale: 'ru', label: 'RUS' },
+  { locale: 'en', label: 'ENG' },
 ] as const;

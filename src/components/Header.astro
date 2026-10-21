@@ -4,7 +4,8 @@ import NavItem from './NavItem.astro';
 import SocialLink from './SocialLink.astro';
 import { navItems } from '../data/nav';
 import { socials } from '../data/socials';
-import { url } from '../utils/url';
+import { getLocale, localeUrl, resolve } from '../i18n';
+import { ui } from '../i18n/ui';
 
 interface Props {
   /** Navigation item highlighted on pages that have no anchored sections. */
@@ -12,6 +13,9 @@ interface Props {
 }
 
 const { active } = Astro.props;
+const locale = getLocale(Astro);
+const t = resolve(ui, locale);
+const items = resolve(navItems, locale);
 ---
 
 <header class="header">
@@ -20,19 +24,19 @@ const { active } = Astro.props;
       {socials.map((social) => <SocialLink network={social.network} href={social.href} />)}
     </div>
     <div class="menu-button">
-      <NavItem data-menu-open aria-haspopup="dialog" aria-controls="menu">Меню</NavItem>
+      <NavItem data-menu-open aria-haspopup="dialog" aria-controls="menu">{t.menu}</NavItem>
     </div>
   </div>
 
   <div class="desktop">
-    <nav class="main-nav" aria-label="Основная навигация">
+    <nav class="main-nav" aria-label={t.mainNav}>
       <ul>
         {
-          navItems.map((item) => (
+          items.map((item) => (
             <li>
               <a
                 class="nav-link"
-                href={url(`/#${item.id}`)}
+                href={localeUrl(locale, `/#${item.id}`)}
                 data-nav={item.id}
                 aria-current={item.id === active ? 'true' : undefined}
               >

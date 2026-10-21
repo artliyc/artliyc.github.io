@@ -1,12 +1,15 @@
 ---
 import { Image } from 'astro:assets';
 import type { Tool } from '../data/skills';
+import { getLocale, resolve } from '../i18n';
+import { ui } from '../i18n/ui';
 
 interface Props {
   tool: Tool;
 }
 
 const { tool } = Astro.props;
+const t = resolve(ui, getLocale(Astro));
 // The black disc is 129.49px inside a 164px ring; icon sizes are relative to the disc.
 const DISC = 129.49;
 const iconStyle = [
@@ -16,7 +19,7 @@ const iconStyle = [
 ---
 
 <li class="tool">
-  <div class="ring" style={`--level: ${tool.level}`} role="img" aria-label={`Уровень владения: ${tool.level}%`}>
+  <div class="ring" style={`--level: ${tool.level}`} role="img" aria-label={`${t.toolLevel}: ${tool.level}%`}>
     <div class="disc">
       <Image src={tool.icon} alt="" width={Math.round(tool.width * 3)} quality={92} style={iconStyle} />
     </div>

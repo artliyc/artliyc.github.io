@@ -1,6 +1,8 @@
 ---
 import { Image } from 'astro:assets';
 import type { Contact } from '../data/contacts';
+import { getLocale, resolve } from '../i18n';
+import { ui } from '../i18n/ui';
 
 interface Props {
   contact: Contact;
@@ -8,6 +10,7 @@ interface Props {
 
 const { contact } = Astro.props;
 const external = contact.href.startsWith('http');
+const t = resolve(ui, getLocale(Astro));
 ---
 
 <a
@@ -30,7 +33,7 @@ const external = contact.href.startsWith('http');
   {
     contact.qr && (
       <span class="qr" style={`--qr-width: ${contact.qr.desktopWidth ?? 214}`}>
-        <Image src={contact.qr.src} alt="QR-код" width={585} quality={92} style={`object-fit: ${contact.qr.fit}`} />
+        <Image src={contact.qr.src} alt={t.qr} width={585} quality={92} style={`object-fit: ${contact.qr.fit}`} />
       </span>
     )
   }

@@ -1,10 +1,13 @@
 import type { ImageMetadata } from 'astro';
 import behanceQr from '../assets/images/qr/behance.png';
 import linkedinQr from '../assets/images/qr/linkedin.png';
+import type { L, Resolved } from '../i18n';
 
-export interface Contact {
+export type Contact = Resolved<ContactData>;
+
+export interface ContactData {
   /** Title lines; more than one line forces a break as in the mockup. */
-  title: string[];
+  title: string[] | L<string[]>;
   href: string;
   value?: string;
   qr?: {
@@ -19,14 +22,18 @@ export interface Contact {
   };
 }
 
-export const contacts: Contact[] = [
-  { title: ['Электронная', 'почта'], value: 'artliyc@gmail.com', href: 'mailto:artliyc@gmail.com' },
+export const contacts: ContactData[] = [
+  {
+    title: { ru: ['Электронная', 'почта'], en: ['E-mail'] },
+    value: 'artliyc@gmail.com',
+    href: 'mailto:artliyc@gmail.com',
+  },
   { title: ['Behance'], href: 'https://www.behance.net/artliyc', qr: { src: behanceQr, fit: 'fill', desktopWidth: 250 } },
-  { title: ['Телефон'], value: '+381617305766', href: 'tel:+381617305766' },
+  { title: { ru: ['Телефон'], en: ['Phone'] }, value: '+381617305766', href: 'tel:+381617305766' },
   {
     title: ['LinkedIn'],
     href: 'https://www.linkedin.com/in/irina-kniazeva-uiux/',
     qr: { src: linkedinQr, fit: 'contain' },
   },
-  { title: ['Телеграм'], value: '@Artliyc', href: 'https://t.me/Artliyc' },
+  { title: { ru: ['Телеграм'], en: ['Telegram'] }, value: '@Artliyc', href: 'https://t.me/Artliyc' },
 ];

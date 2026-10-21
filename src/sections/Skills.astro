@@ -12,16 +12,31 @@ import {
   uxuiSkills,
   workflowTools,
 } from '../data/skills';
+import { getLocale, resolve } from '../i18n';
+
+const t = resolve(
+  {
+    title: { ru: 'Навыки', en: 'Skills' },
+    mainTools: { ru: 'Основные инструменты', en: 'Main tools' },
+    languageModels: { ru: 'Языковые модели', en: 'Language models (LLMs)' },
+    generativeModels: { ru: 'Генеративные модели', en: 'Image generation' },
+    workflow: { ru: 'Внедрение в workflow', en: 'AI in my design workflow' },
+    uxuiSkills,
+    softSkills,
+    softSkillsNote,
+  },
+  getLocale(Astro),
+);
 ---
 
 <section class="skills container screen" id="skills">
-  <h2 class="h1 trim">Навыки</h2>
+  <h2 class="h1 trim">{t.title}</h2>
 
   {/* Two columns on desktop; on mobile the wrappers dissolve into one stack. */}
   <div class="columns">
     <div class="column">
       <div class="block tools">
-        <SectionHeading>Основные инструменты</SectionHeading>
+        <SectionHeading>{t.mainTools}</SectionHeading>
         <ul class="tool-grid">
           {mainTools.map((tool) => <ToolRing tool={tool} />)}
         </ul>
@@ -31,17 +46,17 @@ import {
         <SectionHeading>AI</SectionHeading>
         <div class="ai-groups">
           <div class="group">
-            <h4 class="group-title h4">Языковые модели</h4>
+            <h4 class="group-title h4">{t.languageModels}</h4>
             <ul class="ai-tools">
               {languageModels.map((model) => <AiTool name={model.name} icon={model.icon} />)}
             </ul>
           </div>
           <div class="group">
-            <h4 class="group-title h4">Генеративные модели</h4>
+            <h4 class="group-title h4">{t.generativeModels}</h4>
             <SkillTags tags={generativeModels} />
           </div>
           <div class="group">
-            <h4 class="group-title h4">Внедрение в workflow</h4>
+            <h4 class="group-title h4">{t.workflow}</h4>
             <SkillTags tags={workflowTools} />
           </div>
         </div>
@@ -52,16 +67,16 @@ import {
       <div class="block uxui">
         <SectionHeading variant="violet">UX/UI</SectionHeading>
         <ul class="list text-list trim">
-          {uxuiSkills.map((skill) => <li>{skill}</li>)}
+          {t.uxuiSkills.map((skill) => <li>{skill}</li>)}
         </ul>
       </div>
 
       <div class="block soft">
         <SectionHeading variant="violet">Soft Skills</SectionHeading>
         <ul class="list text-list trim">
-          {softSkills.map((skill) => <li>{skill}</li>)}
+          {t.softSkills.map((skill) => <li>{skill}</li>)}
         </ul>
-        <p class="note text-1 trim">{softSkillsNote}</p>
+        <p class="note text-1 trim">{t.softSkillsNote}</p>
       </div>
     </div>
   </div>

@@ -1,7 +1,10 @@
 ---
 import { languages } from '../data/nav';
+import { getLocale, localeUrl, pagePath } from '../i18n';
 
-const current = Astro.currentLocale ?? 'ru';
+const current = getLocale(Astro);
+// Each option opens the same page in its language: /projects/nda/ ⇄ /en/projects/nda/.
+const path = pagePath(Astro.url.pathname);
 ---
 
 <div class="language-switch">
@@ -9,15 +12,26 @@ const current = Astro.currentLocale ?? 'ru';
     languages.map((language) => (
       <a
         class="option button-1"
-        href={language.href}
+        href={localeUrl(language.locale, path)}
         hreflang={language.locale}
         aria-current={language.locale === current ? 'true' : undefined}
+        data-language-link
       >
         <span class="trim">{language.label}</span>
       </a>
     ))
   }
 </div>
+
+<script>
+  // On the main page, open the other language at the section being read.
+  document.querySelectorAll<HTMLAnchorElement>('[data-language-link]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const section = document.querySelector<HTMLElement>('[data-nav][aria-current]')?.dataset.nav;
+      if (section && document.getElementById(section)) link.hash = section;
+    });
+  });
+</script>
 
 <style>
   .language-switch {
