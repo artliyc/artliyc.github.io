@@ -70,6 +70,11 @@ const path = pagePath(Astro.url.pathname);
       letter-spacing: -0.03em;
     }
 
+    /* The switch floats over the page: a white fill keeps the active half readable on the violet panel. */
+    .option[aria-current] {
+      background: var(--color-white);
+    }
+
     .option:first-child {
       border-radius: calc(60 * var(--u)) 0 0 calc(60 * var(--u));
     }
