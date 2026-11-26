@@ -40,5 +40,13 @@ const path = pagePath(Astro.url.pathname);
     <main>
       <slot />
     </main>
+    <script>
+      // See .smooth-scroll in global.css: the browser has already jumped to the #section by now.
+      const enableSmoothScroll = () =>
+        requestAnimationFrame(() => document.documentElement.classList.add('smooth-scroll'));
+
+      if (document.readyState === 'complete') enableSmoothScroll();
+      else addEventListener('load', enableSmoothScroll, { once: true });
+    </script>
   </body>
 </html>

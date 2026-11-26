@@ -13,8 +13,13 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+/*
+ * Smooth only for jumps inside an open page (menu links). The class is added
+ * after load, so arriving from another page at /#projects lands on the section
+ * at once instead of gliding past the screens above it.
+ */
 @media (prefers-reduced-motion: no-preference) {
-  html {
+  html.smooth-scroll {
     scroll-behavior: smooth;
   }
 }
