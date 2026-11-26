@@ -10,7 +10,7 @@ import type { Project, ProjectData } from './types';
 export type { Project } from './types';
 
 /** Order of the cards on the main page. */
-const projects: ProjectData[] = [aliensZombiesRobots, redoc, farManor, nda, marketplaceMvp, avenueRose];
+const projects: ProjectData[] = [aliensZombiesRobots, redoc, nda, marketplaceMvp, farManor, avenueRose];
 
 export function getProjects(locale: Locale): Project[] {
   return projects.map((project) => resolve(project, locale));
