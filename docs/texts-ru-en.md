@@ -238,8 +238,8 @@
 - EN: Excerpt from the final report on the exploration of the gamified interface (Interface B), which I designed to test a hypothesis:
 
 `testimonials.2.p2`
-- RU: «Хотя Интерфейс В потерпел закономерное поражение из-за повышенного визуального шума, его функциональное ядро (система быстрых фильтров, агрегированные числовые индикаторы статусов, готовые шаблоны реестров) представляет собой колоссальную ценность.
-- EN: “While Interface B predictably underperformed due to increased visual noise, its functional core, namely the quick filter system, aggregated numerical status indicators, and preconfigured registry templates, represents significant value.
+- RU: «Функциональное ядро Интерфейса В (система быстрых фильтров, агрегированные числовые индикаторы статусов, готовые шаблоны реестров) представляет собой колоссальную ценность.
+- EN: “The functional core of Interface B (the quick filter system, aggregated numerical status indicators, and preconfigured registry templates) represents significant value.
 
 `testimonials.2.p3`
 - RU: Рекомендуется интегрировать эти инструменты в спокойную архитектуру Интерфейса А, используя скрытые выпадающие панели или шторки.»
@@ -476,8 +476,8 @@
 - EN: A visual novel with interactive stories by an indie developer, designed for mobile devices.
 
 `nda.card.p2`
-- RU: Проект в стадии разработки, я отвечаю полностью за интерфейс: ключевые экраны игры, масштабируемая дизайн-система. На сегодняшний день спроектировала UI читалки, каталог и карточку истории. Выстраиваю единый визуальный язык в футуристическом стиле.
-- EN: The project is in development. I am responsible for the whole interface: key game screens and a scalable design system. So far, I have designed the reader UI, the catalog, and the story card. I am building a consistent visual language in a futuristic style.
+- RU: Проект в стадии разработки, я отвечала полностью за интерфейс: ключевые экраны игры, масштабируемая дизайн-система. Выстроила единый визуальный язык в футуристическом стиле. Передала все экраны и ассеты разработчикам.
+- EN: The project is in development. I was fully responsible for the interface: key game screens and a scalable design system. I built a consistent visual language in a futuristic style. I handed off all screens and assets to the developers.
 
 **Страница проекта**
 
@@ -510,24 +510,28 @@
 - EN: Tools: Figma, Claude Design, Ideogram, ChatGPT
 
 `nda.results.intro`
-- RU: Работа по проекту находится в активном процессе, но на сегодняшний день я уже сделала следующее:
-- EN: The project is still in progress, but I have already done the following:
+- RU: Разработка игры продолжается, однако моя работа над дизайн-частью проекта уже завершена. Были разработаны следующие экраны:
+- EN: Game development is still ongoing, but my design work on the project is complete. I designed the following screens:
 
 `nda.results.1`
-- RU: Разработала часть масштабируемой дизайн-системы с компонентами, вариантами и состояниями
-- EN: Built part of a scalable design system with components, variants, and states
+- RU: Каталог (является главным экраном игры) с различными категориями и подборками новелл
+- EN: Catalog (the main screen of the game) with different categories and novel collections
 
 `nda.results.2`
-- RU: Создала UI каталога, читалки и карточек в едином футуристическом стиле
-- EN: Designed the UI for the catalog, reader, and cards in a consistent futuristic style
+- RU: Читалка с прямой речью нарратора, персонажей и вариантами ответов игрока
+- EN: Reader with narrator and character dialogue and player response options
 
 `nda.results.3`
-- RU: Создала серию игровых иконок и HUD-элементов, выдержанных как единый набор
-- EN: Created a series of game icons and HUD elements that work as one consistent set
+- RU: Страницы с маркетинговыми предложениями (подписки и покупки паков)
+- EN: Marketing offer pages (subscriptions and pack purchases)
 
 `nda.results.4`
-- RU: Сформировала цветовую систему ролей и правила именования компонентов для консистентности
-- EN: Created a color system for roles and naming rules for components to keep the design consistent
+- RU: Загрузка историй и карточки с описаниями
+- EN: Story loading screens and story cards with descriptions
+
+`nda.results.5`
+- RU: Галерея персонажей и их страницы
+- EN: Character gallery and character pages
 
 ### 3.5. MVP Маркетплейса — `src/data/projects/marketplace-mvp.ts`
 
@@ -538,12 +542,12 @@
 - EN: Marketplace MVP
 
 `marketplace.card.p1`
-- RU: Я спроектировала приложение с нуля в рамках учебного проекта. По итогу разработаны более 60+ экранов продукта в светлой и тёмной темах (всего 120+ экранов).
-- EN: I designed this app from scratch as a student project. I created 60+ product screens in light and dark themes (120+ screens in total).
+- RU: Спроектировала MVP приложения с нуля. По итогу разработаны более 60 экранов продукта в светлой и тёмной темах (всего 120+ экранов).
+- EN: I designed the app MVP from scratch. I created over 60 product screens in light and dark themes (120+ screens in total).
 
 `marketplace.card.p2`
-- RU: Работа велась по полному циклу дизайн-процесса, близкому к реальной продуктовой разработке: от аналитики и постановки задач до финального UI.
-- EN: Throughout the project, I followed a full-cycle design process closely modeled after real-world product development, encompassing everything from initial analytics and task definition to the final UI.
+- RU: Работа велась по полному циклу дизайн-процесса: от аналитики и постановки задач до финального UI.
+- EN: Throughout the project, I followed a full-cycle design process, from initial analytics and task definition to the final UI.
 
 **Страница проекта**
 
@@ -552,8 +556,8 @@
 - EN: Marketplace MVP
 
 `marketplace.about`
-- RU: MVP мобильного приложения для маркетплейса одежды (учебный проект)
-- EN: MVP of a mobile application for a clothing marketplace (student project)
+- RU: MVP мобильного приложения для маркетплейса одежды
+- EN: MVP of a mobile application for a clothing marketplace
 
 `marketplace.role.1`
 - RU: Спроектировала интерфейс маркетплейса одежды «с нуля» до финальных макетов.

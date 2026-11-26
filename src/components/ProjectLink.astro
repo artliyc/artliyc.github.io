@@ -1,0 +1,64 @@
+---
+import { Image } from 'astro:assets';
+import type { Project } from '../data/projects';
+import { getLocale, resolve } from '../i18n';
+import { ui } from '../i18n/ui';
+
+interface Props {
+  link: NonNullable<Project['link']>;
+  class?: string;
+}
+
+const { link, class: className } = Astro.props;
+const t = resolve(ui, getLocale(Astro));
+---
+
+<div class:list={['project-link', className, { 'with-qr': link.qr }]}>
+  <a class="h6 trim" href={link.href} target="_blank" rel="noopener noreferrer">
+    {link.label}
+  </a>
+  {link.qr && <Image src={link.qr} alt={t.qr} width={672} quality={92} />}
+</div>
+
+<style>
+  .project-link {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .project-link a {
+    color: var(--color-violet);
+    text-decoration: underline;
+    text-underline-position: from-font;
+  }
+
+  .project-link.with-qr {
+    width: 224px;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .project-link.with-qr a {
+    text-decoration: none;
+  }
+
+  .project-link img {
+    width: 100%;
+    height: auto;
+  }
+
+  @media (min-width: 1024px) {
+    .project-link {
+      gap: calc(8 * var(--u));
+    }
+
+    .project-link a {
+      font-size: calc(19 * var(--u));
+    }
+
+    .project-link.with-qr {
+      width: calc(224 * var(--u));
+    }
+  }
+</style>

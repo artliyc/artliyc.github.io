@@ -11,8 +11,8 @@ export const nda: ProjectData = {
       en: 'A visual novel with interactive stories by an indie developer, designed for mobile devices.',
     },
     {
-      ru: 'Проект в стадии разработки, я отвечаю полностью за интерфейс: ключевые экраны игры, масштабируемая дизайн-система. На сегодняшний день спроектировала UI читалки, каталог и карточку истории. Выстраиваю единый визуальный язык в футуристическом стиле.',
-      en: 'The project is in development. I am responsible for the whole interface: key game screens and a scalable design system. So far, I have designed the reader UI, the catalog, and the story card. I am building a consistent visual language in a futuristic style.',
+      ru: 'Проект в стадии разработки, я отвечала полностью за интерфейс: ключевые экраны игры, масштабируемая дизайн-система. Выстроила единый визуальный язык в футуристическом стиле. Передала все экраны и ассеты разработчикам.',
+      en: 'The project is in development. I was fully responsible for the interface: key game screens and a scalable design system. I built a consistent visual language in a futuristic style. I handed off all screens and assets to the developers.',
     },
   ],
   tags: ['Web', 'Mobile', 'Game Interface', 'B2C', 'UX/UI design'],
@@ -63,29 +63,27 @@ export const nda: ProjectData = {
         {
           paragraphs: [
             {
-              ru: 'Работа по проекту находится в активном процессе, но на сегодняшний день я уже сделала следующее:',
-              en: 'The project is still in progress, but I have already done the following:',
+              ru: 'Разработка игры продолжается, однако моя работа над дизайн-частью проекта уже завершена. Были разработаны следующие экраны:',
+              en: 'Game development is still ongoing, but my design work on the project is complete. I designed the following screens:',
             },
           ],
         },
         {
           list: [
             {
-              ru: 'Разработала часть масштабируемой дизайн-системы с компонентами, вариантами и состояниями',
-              en: 'Built part of a scalable design system with components, variants, and states',
+              ru: 'Каталог (является главным экраном игры) с различными категориями и подборками новелл',
+              en: 'Catalog (the main screen of the game) with different categories and novel collections',
             },
             {
-              ru: 'Создала UI каталога, читалки и карточек в едином футуристическом стиле',
-              en: 'Designed the UI for the catalog, reader, and cards in a consistent futuristic style',
+              ru: 'Читалка с прямой речью нарратора, персонажей и вариантами ответов игрока',
+              en: 'Reader with narrator and character dialogue and player response options',
             },
             {
-              ru: 'Создала серию игровых иконок и HUD-элементов, выдержанных как единый набор',
-              en: 'Created a series of game icons and HUD elements that work as one consistent set',
+              ru: 'Страницы с маркетинговыми предложениями (подписки и покупки паков)',
+              en: 'Marketing offer pages (subscriptions and pack purchases)',
             },
-            {
-              ru: 'Сформировала цветовую систему ролей и правила именования компонентов для консистентности',
-              en: 'Created a color system for roles and naming rules for components to keep the design consistent',
-            },
+            { ru: 'Загрузка историй и карточки с описаниями', en: 'Story loading screens and story cards with descriptions' },
+            { ru: 'Галерея персонажей и их страницы', en: 'Character gallery and character pages' },
           ],
         },
       ],

@@ -22,12 +22,12 @@ export const marketplaceMvp: ProjectData = {
   title: { ru: 'MVP Маркетплейса', en: 'Marketplace MVP' },
   description: [
     {
-      ru: 'Я спроектировала приложение с нуля в рамках учебного проекта. По итогу разработаны более 60+ экранов продукта в светлой и тёмной темах (всего 120+ экранов).',
-      en: 'I designed this app from scratch as a student project. I created 60+ product screens in light and dark themes (120+ screens in total).',
+      ru: 'Спроектировала MVP приложения с нуля. По итогу разработаны более 60 экранов продукта в светлой и тёмной темах (всего 120+ экранов).',
+      en: 'I designed the app MVP from scratch. I created over 60 product screens in light and dark themes (120+ screens in total).',
     },
     {
-      ru: 'Работа велась по полному циклу дизайн-процесса, близкому к реальной продуктовой разработке: от аналитики и постановки задач до финального UI.',
-      en: 'Throughout the project, I followed a full-cycle design process closely modeled after real-world product development, encompassing everything from initial analytics and task definition to the final UI.',
+      ru: 'Работа велась по полному циклу дизайн-процесса: от аналитики и постановки задач до финального UI.',
+      en: 'Throughout the project, I followed a full-cycle design process, from initial analytics and task definition to the final UI.',
     },
   ],
   tags: ['Mobile App', 'B2C', 'UX/UI design'],
@@ -37,10 +37,11 @@ export const marketplaceMvp: ProjectData = {
   meta: {
     tags: 'mobile app, ux/ui design, B2C',
     about: {
-      ru: 'MVP мобильного приложения для маркетплейса одежды (учебный проект)',
-      en: 'MVP of a mobile application for a clothing marketplace (student project)',
+      ru: 'MVP мобильного приложения для маркетплейса одежды',
+      en: 'MVP of a mobile application for a clothing marketplace',
     },
   },
+  desktopColumns: { role: 600, results: 600 },
   sections: [
     {
       title: sectionTitles.role,
@@ -140,5 +141,6 @@ export const marketplaceMvp: ProjectData = {
   link: {
     label: { ru: 'Ссылка на проект в Figma', en: 'Figma link' },
     href: 'https://www.figma.com/design/sniHkreM9UmfTMdzRneWhA/Irina-Kniazeva-%7C-Mobile-App?node-id=2803-18183&t=FefLi5a3VfazrQBH-1',
+    inResults: true,
   },
 };

@@ -39,8 +39,8 @@ export const testimonials: TestimonialData[] = [
         en: 'Excerpt from the final report on the exploration of the gamified interface (Interface B), which I designed to test a hypothesis:',
       },
       {
-        ru: '«Хотя Интерфейс В потерпел закономерное поражение из-за повышенного визуального шума, его функциональное ядро (система быстрых фильтров, агрегированные числовые индикаторы статусов, готовые шаблоны реестров) представляет собой колоссальную ценность.',
-        en: '“While Interface B predictably underperformed due to increased visual noise, its functional core, namely the quick filter system, aggregated numerical status indicators, and preconfigured registry templates, represents significant value.',
+        ru: '«Функциональное ядро Интерфейса В (система быстрых фильтров, агрегированные числовые индикаторы статусов, готовые шаблоны реестров) представляет собой колоссальную ценность.',
+        en: '“The functional core of Interface B (the quick filter system, aggregated numerical status indicators, and preconfigured registry templates) represents significant value.',
       },
       {
         ru: 'Рекомендуется интегрировать эти инструменты в спокойную архитектуру Интерфейса А, используя скрытые выпадающие панели или шторки.»',

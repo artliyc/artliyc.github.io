@@ -39,6 +39,8 @@ export interface ProjectLink {
   label: L;
   href: string;
   qr?: ImageMetadata;
+  /** Placed under the results text (on desktop at the bottom of the column) instead of after the gallery. */
+  inResults?: boolean;
 }
 
 export interface ProjectData {
@@ -59,6 +61,8 @@ export interface ProjectData {
   pageTitle?: Text;
   company?: Text;
   meta: { tags: string; about: L };
+  /** Desktop widths of the role and results columns in px of the 1920 frame; 748 and 590 by default. */
+  desktopColumns?: { role: number; results: number };
   sections: TextSection[];
   /** Groups are separated by 30px, items inside a group by 16px. */
   gallery: GalleryItemData[][];

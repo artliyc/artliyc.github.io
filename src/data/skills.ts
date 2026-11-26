@@ -22,11 +22,11 @@ export interface Tool {
 }
 
 export const mainTools: Tool[] = [
-  { name: 'Figma', level: 75, icon: figma, width: 63.46, height: 60.25 },
-  { name: 'Photoshop', level: 75, icon: photoshop, width: 67.94, height: 67.94, offsetY: -3.24 },
-  { name: 'Illustrator', level: 50, icon: illustrator, width: 70.13, height: 69.59 },
+  { name: 'Figma', level: 90, icon: figma, width: 63.46, height: 60.25 },
+  { name: 'Photoshop', level: 90, icon: photoshop, width: 67.94, height: 67.94, offsetY: -3.24 },
+  { name: 'Illustrator', level: 65, icon: illustrator, width: 70.13, height: 69.59 },
   { name: 'After Effects', level: 50, icon: afterEffects, width: 64.75, height: 64.75 },
-  { name: 'Unity', level: 25, icon: unity, width: 64.75, height: 64.75 },
+  { name: 'Unity', level: 50, icon: unity, width: 64.75, height: 64.75 },
 ];
 
 export const languageModels = [
